@@ -1,7 +1,7 @@
 #!/bin/bash
 
-cp .tmux.conf ~/.tmux.conf
-cp .tmux.conf.local ~/.tmux.conf.local
+backup_and_copy .tmux.conf ~/.tmux.conf
+backup_and_copy .tmux.conf.local ~/.tmux.conf.local
 
 if [ ! -d ~/.tmux/plugins/tpm ]; then
   git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm

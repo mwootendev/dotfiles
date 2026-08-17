@@ -30,5 +30,5 @@ else
   git -C $ZSH_CUSTOM/plugins/zsh-syntax-highlighting pull
 fi
 
-cp .zshrc ~/.zshrc
-cp .p10k.zsh ~/.p10k.zsh
+backup_and_copy .zshrc ~/.zshrc
+backup_and_copy .p10k.zsh ~/.p10k.zsh
