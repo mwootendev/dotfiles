@@ -5,7 +5,10 @@ cp git/.gitconfig ~/.gitconfig
 cp .aliases ~/.aliases
 cp .exports ~/.exports
 cp .profile ~/.profile
-cp vim/.vimrc ~/.vimrc
+
+# Neovim configuration installation
+mkdir -p ~/.config/nvim
+cp nvim/init.lua ~/.config/nvim/init.lua
 
 for feature in tmux zsh; do
   pushd $feature
